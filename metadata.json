@@ -1,0 +1,6 @@
+{
+  "name": "Goodbye 2026, Hello 2027",
+  "description": "A futuristic 3D liquid glass New Year celebration experience for friends, featuring interactive 3D typography, fireworks, countdown to midnight, and an unfolding glass wish envelope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
